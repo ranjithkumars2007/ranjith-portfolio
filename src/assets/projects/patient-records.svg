@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660">
+  <defs>
+    <radialGradient id="g" cx="76%" cy="58%" r="58%">
+      <stop offset="0%" stop-color="#ff3b1d" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="660" fill="#0d0d10"/>
+  <rect width="960" height="660" fill="url(#g)"/>
+  <rect x="36" y="36" width="888" height="588" fill="#111114" stroke="#f3f1ea" stroke-opacity="0.14" stroke-width="1.5"/>
+  <line x1="36" y1="100" x2="924" y2="100" stroke="#f3f1ea" stroke-opacity="0.12"/>
+  <circle cx="72" cy="68" r="7" fill="#ff3b1d"/>
+  <text x="92" y="74" font-family="Onest,sans-serif" font-size="15" font-weight="600" letter-spacing="2.4" fill="#f3f1ea">JAVA · OOP</text>
+  <text x="728" y="73" font-family="Onest,sans-serif" font-size="12" letter-spacing="2" fill="#807f78">RECORD SYSTEM</text>
+
+  <text x="72" y="172" font-family="Anton,sans-serif" font-size="56" fill="#f3f1ea">PATIENT MEDICAL</text>
+  <text x="72" y="232" font-family="Anton,sans-serif" font-size="56" fill="#ff3b1d">RECORD SYSTEM</text>
+
+  <!-- Minimal OOP Record Table -->
+  <rect x="72" y="274" width="816" height="270" fill="#151519" stroke="#f3f1ea" stroke-opacity="0.12"/>
+  <line x1="72" y1="330" x2="888" y2="330" stroke="#f3f1ea" stroke-opacity="0.14"/>
+  <text x="104" y="309" font-family="Onest,sans-serif" font-size="11" letter-spacing="2" fill="#ff3b1d">CLASS · PATIENT</text>
+  <text x="340" y="309" font-family="Onest,sans-serif" font-size="11" letter-spacing="2" fill="#807f78">ATTRIBUTES</text>
+  <text x="640" y="309" font-family="Onest,sans-serif" font-size="11" letter-spacing="2" fill="#807f78">OPERATIONS</text>
+
+  <text x="104" y="382" font-family="Onest,sans-serif" font-size="16" font-weight="600" fill="#f3f1ea">Encapsulation</text>
+  <text x="340" y="382" font-family="Onest,sans-serif" font-size="15" fill="#807f78">Patient ID · Name · Details</text>
+  <text x="640" y="382" font-family="Onest,sans-serif" font-size="15" fill="#f3f1ea">Store Record</text>
+  <line x1="104" y1="408" x2="856" y2="408" stroke="#f3f1ea" stroke-opacity="0.08"/>
+
+  <text x="104" y="452" font-family="Onest,sans-serif" font-size="16" font-weight="600" fill="#f3f1ea">Modularity</text>
+  <text x="340" y="452" font-family="Onest,sans-serif" font-size="15" fill="#807f78">Structured class hierarchy</text>
+  <text x="640" y="452" font-family="Onest,sans-serif" font-size="15" fill="#f3f1ea">Retrieve &amp; Manage</text>
+  <line x1="104" y1="478" x2="856" y2="478" stroke="#f3f1ea" stroke-opacity="0.08"/>
+
+  <text x="104" y="518" font-family="Onest,sans-serif" font-size="14" letter-spacing="2" fill="#ff3b1d">OBJECT-ORIENTED PROGRAMMING</text>
+  <text x="856" y="518" text-anchor="end" font-family="Onest,sans-serif" font-size="12" letter-spacing="2" fill="#807f78">JAVA APPLICATION</text>
+</svg>

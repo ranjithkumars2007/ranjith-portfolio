@@ -1,0 +1,345 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Anton", Impact, ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Onest", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Onest", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Editorial Warm-Light Palette (optional toggle) */
+:root {
+  --background: #f3f1ea;
+  --foreground: #0c0c0f;
+  --surface: #e8e5dc;
+  --surface-2: #dedad0;
+  --muted: #5a5952;
+  --line: rgba(12, 12, 15, 0.12);
+  --line-strong: rgba(12, 12, 15, 0.28);
+  --accent: #e02d12;
+  --accent-2: #ff5733;
+  --gutter: 2.5rem;
+  --section: 8.5rem;
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-quart: cubic-bezier(0.165, 0.84, 0.44, 1);
+  --ease-wipe: cubic-bezier(0.22, 1, 0.36, 1);
+  color-scheme: light;
+}
+
+/* Signature Marcus Vane Dark Editorial Palette (default) */
+.dark {
+  --background: #08080a;
+  --foreground: #f3f1ea;
+  --surface: #111114;
+  --surface-2: #17171b;
+  --muted: #807f78;
+  --line: rgba(243, 241, 234, 0.1);
+  --line-strong: rgba(243, 241, 234, 0.22);
+  --accent: #ff3b1d;
+  --accent-2: #ff6a3d;
+  color-scheme: dark;
+}
+
+/* Adaptive rem-based viewport scaling (1920px baseline = 16px root) */
+html {
+  font-size: 16px;
+  background-color: var(--background);
+  scroll-behavior: auto;
+}
+
+@media (max-width: 1920px) {
+  html {
+    font-size: 0.833333vw;
+  }
+}
+@media (max-width: 1440px) {
+  html {
+    font-size: 1.111111vw;
+  }
+}
+@media (max-width: 1024px) {
+  html {
+    font-size: 1.5625vw;
+  }
+}
+@media (max-width: 640px) {
+  html {
+    font-size: clamp(14px, 4.15vw, 17px);
+  }
+  :root {
+    --gutter: 18px;
+    --section: 4.5rem;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+  overscroll-behavior-y: none;
+  transition: background-color 280ms ease, color 280ms ease;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background-color: var(--accent);
+  color: var(--background);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Lenis smooth scroll helpers */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Typography helpers matching the editorial scale */
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.type-hero {
+  font-size: 6.2rem;
+  line-height: 0.8;
+}
+
+@media (min-width: 640px) {
+  .type-hero {
+    font-size: 13.5rem;
+    line-height: 0.78;
+  }
+}
+
+@media (min-width: 768px) {
+  .type-hero {
+    font-size: 16.5rem;
+    line-height: 0.78;
+  }
+}
+
+@media (min-width: 1024px) {
+  .type-hero {
+    font-size: 22rem;
+    line-height: 0.78;
+  }
+}
+
+@media (min-width: 1440px) {
+  .type-hero {
+    font-size: 25.5rem;
+    line-height: 0.78;
+  }
+}
+
+.type-mega {
+  font-size: 13rem;
+  line-height: 0.86;
+}
+
+.type-display {
+  font-size: 7.5rem;
+  line-height: 0.9;
+}
+
+.type-h1 {
+  font-size: 5rem;
+  line-height: 0.95;
+}
+
+.type-h2 {
+  font-size: 3.25rem;
+  line-height: 1;
+}
+
+.type-h3 {
+  font-size: 1.75rem;
+  line-height: 1.15;
+}
+
+.type-lead {
+  font-size: 1.375rem;
+  line-height: 1.45;
+}
+
+.type-body {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.type-eyebrow {
+  font-size: 0.8125rem;
+  line-height: 1.2;
+}
+
+/* Marquee infinite linear track */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  flex-wrap: nowrap;
+  will-change: transform;
+  animation: mv-marquee 22s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes mv-marquee {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Editorial nav underline sweep */
+.nav-link-line {
+  position: relative;
+}
+
+.nav-link-line::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -0.25rem;
+  width: 0;
+  height: 1px;
+  background-color: var(--accent);
+  transition: width 320ms var(--ease-expo);
+}
+
+.nav-link-line:hover::after,
+.nav-link-line[data-active='true']::after {
+  width: 100%;
+}
+
+/* Social link leading accent rule */
+.social-rule-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  color: var(--muted);
+  transition: color 260ms ease, gap 320ms var(--ease-expo);
+}
+
+.social-rule-link::before {
+  content: '';
+  display: inline-block;
+  width: 0;
+  height: 1px;
+  background-color: var(--accent);
+  transition: width 320ms var(--ease-expo);
+}
+
+.social-rule-link:hover {
+  color: var(--foreground);
+  gap: 0.75rem;
+}
+
+.social-rule-link:hover::before {
+  width: 1.5rem;
+}
+
+/* Reveal primitives (scroll-triggered .in-view + hero mount) */
+.split-line-mask {
+  display: block;
+  overflow: hidden;
+}
+
+.split-line-inner {
+  display: block;
+  transform: translateY(110%);
+  opacity: 0;
+  transition:
+    transform 860ms var(--ease-expo),
+    opacity 720ms var(--ease-expo);
+  will-change: transform, opacity;
+}
+
+.is-visible .split-line-inner,
+.split-line-inner.is-visible {
+  transform: translateY(0%);
+  opacity: 1;
+}
+
+.reveal-block {
+  opacity: 0;
+  transform: translateY(36px);
+  transition:
+    transform 600ms var(--ease-expo),
+    opacity 540ms var(--ease-expo);
+  will-change: transform, opacity;
+}
+
+.reveal-block.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-word-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.reveal-word-inner {
+  display: inline-block;
+  transform: translateY(18px);
+  opacity: 0;
+  animation: mv-word-rise 520ms var(--ease-quart) forwards;
+}
+
+@keyframes mv-word-rise {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none !important;
+  }
+
+  .split-line-inner,
+  .reveal-block,
+  .reveal-word-inner {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660">
+  <defs>
+    <radialGradient id="g" cx="30%" cy="62%" r="58%">
+      <stop offset="0%" stop-color="#ff3b1d" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="660" fill="#0d0d10"/>
+  <rect width="960" height="660" fill="url(#g)"/>
+  <rect x="36" y="36" width="888" height="588" fill="#111114" stroke="#f3f1ea" stroke-opacity="0.14" stroke-width="1.5"/>
+  <line x1="36" y1="100" x2="924" y2="100" stroke="#f3f1ea" stroke-opacity="0.12"/>
+  <circle cx="72" cy="68" r="7" fill="#ff3b1d"/>
+  <text x="92" y="74" font-family="Onest,sans-serif" font-size="15" font-weight="600" letter-spacing="2.4" fill="#f3f1ea">UIPATH RPA</text>
+  <text x="720" y="73" font-family="Onest,sans-serif" font-size="12" letter-spacing="2" fill="#807f78">AUTOMATION FLOW</text>
+
+  <text x="480" y="182" text-anchor="middle" font-family="Anton,sans-serif" font-size="56" fill="#f3f1ea">COLLEGE FEE DUE</text>
+  <text x="480" y="242" text-anchor="middle" font-family="Anton,sans-serif" font-size="52" fill="#ff3b1d">REMINDER AUTOMATION</text>
+
+  <!-- Minimal Workflow Nodes -->
+  <rect x="86" y="318" width="210" height="148" fill="#17171b" stroke="#f3f1ea" stroke-opacity="0.2"/>
+  <text x="114" y="360" font-family="Onest,sans-serif" font-size="11" letter-spacing="2.2" fill="#ff3b1d">STEP 01</text>
+  <text x="114" y="406" font-family="Onest,sans-serif" font-size="20" font-weight="600" fill="#f3f1ea">Read Records</text>
+  <text x="114" y="434" font-family="Onest,sans-serif" font-size="13" fill="#807f78">Fee schedule data</text>
+
+  <line x1="296" y1="392" x2="375" y2="392" stroke="#ff3b1d" stroke-width="2"/>
+  <polygon points="375,384 375,400 388,392" fill="#ff3b1d"/>
+
+  <rect x="388" y="318" width="210" height="148" fill="#17171b" stroke="#ff3b1d" stroke-opacity="0.58"/>
+  <text x="416" y="360" font-family="Onest,sans-serif" font-size="11" letter-spacing="2.2" fill="#ff3b1d">STEP 02</text>
+  <text x="416" y="406" font-family="Onest,sans-serif" font-size="20" font-weight="600" fill="#f3f1ea">Check Due Date</text>
+  <text x="416" y="434" font-family="Onest,sans-serif" font-size="13" fill="#807f78">Filter pending status</text>
+
+  <line x1="598" y1="392" x2="677" y2="392" stroke="#ff3b1d" stroke-width="2"/>
+  <polygon points="677,384 677,400 690,392" fill="#ff3b1d"/>
+
+  <rect x="690" y="318" width="184" height="148" fill="#17171b" stroke="#f3f1ea" stroke-opacity="0.2"/>
+  <text x="718" y="360" font-family="Onest,sans-serif" font-size="11" letter-spacing="2.2" fill="#ff3b1d">STEP 03</text>
+  <text x="718" y="406" font-family="Onest,sans-serif" font-size="20" font-weight="600" fill="#f3f1ea">Send Alert</text>
+  <text x="718" y="434" font-family="Onest,sans-serif" font-size="13" fill="#807f78">Automated reminder</text>
+
+  <text x="480" y="558" text-anchor="middle" font-family="Onest,sans-serif" font-size="12" letter-spacing="2.8" fill="#807f78">UIPATH STUDIO · ROBOTIC PROCESS AUTOMATION</text>
+</svg>

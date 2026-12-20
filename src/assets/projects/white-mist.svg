@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660">
+  <defs>
+    <radialGradient id="g" cx="28%" cy="54%" r="54%">
+      <stop offset="0%" stop-color="#ff3b1d" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3f1ea" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#807f78" stop-opacity="0.32"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="660" fill="#0d0d10"/>
+  <rect width="960" height="660" fill="url(#g)"/>
+  <rect x="36" y="36" width="888" height="588" fill="#111114" stroke="#f3f1ea" stroke-opacity="0.14" stroke-width="1.5"/>
+  <line x1="36" y1="100" x2="924" y2="100" stroke="#f3f1ea" stroke-opacity="0.12"/>
+  <text x="72" y="74" font-family="Onest,sans-serif" font-size="16" font-weight="600" letter-spacing="3.2" fill="#f3f1ea">WHITE MIST</text>
+  <text x="610" y="73" font-family="Onest,sans-serif" font-size="12" letter-spacing="1.8" fill="#807f78">PRODUCTS</text>
+  <text x="716" y="73" font-family="Onest,sans-serif" font-size="12" letter-spacing="1.8" fill="#807f78">WISHLIST</text>
+  <rect x="818" y="52" width="76" height="32" fill="#ff3b1d"/>
+  <text x="856" y="73" text-anchor="middle" font-family="Onest,sans-serif" font-size="11" font-weight="600" letter-spacing="1.6" fill="#08080a">CART</text>
+
+  <rect x="66" y="132" width="366" height="458" fill="#17171b" stroke="#f3f1ea" stroke-opacity="0.12"/>
+  <circle cx="249" cy="322" r="118" fill="#ff3b1d" fill-opacity="0.09"/>
+  <rect x="222" y="186" width="54" height="30" rx="4" fill="#f3f1ea"/>
+  <path d="M198 230 C198 216 300 216 300 230 L318 398 C318 426 298 446 249 446 C200 446 180 426 180 398 Z" fill="url(#bt)"/>
+  <rect x="204" y="302" width="90" height="86" fill="#08080a" fill-opacity="0.9"/>
+  <text x="249" y="338" text-anchor="middle" font-family="Anton,sans-serif" font-size="20" letter-spacing="1" fill="#f3f1ea">WHITE</text>
+  <text x="249" y="362" text-anchor="middle" font-family="Anton,sans-serif" font-size="20" letter-spacing="1" fill="#ff3b1d">MIST</text>
+  <rect x="116" y="502" width="266" height="46" fill="#ff3b1d"/>
+  <text x="249" y="530" text-anchor="middle" font-family="Onest,sans-serif" font-size="12" font-weight="600" letter-spacing="1.8" fill="#08080a">CHECKOUT FLOW</text>
+
+  <text x="468" y="168" font-family="Onest,sans-serif" font-size="12" letter-spacing="2.4" fill="#ff3b1d">02 / E-COMMERCE PLATFORM</text>
+  <text x="468" y="226" font-family="Anton,sans-serif" font-size="54" fill="#f3f1ea">LIQUID DETERGENT</text>
+  <text x="468" y="282" font-family="Anton,sans-serif" font-size="54" fill="#ff3b1d">STOREFRONT</text>
+  <text x="468" y="320" font-family="Onest,sans-serif" font-size="15" fill="#807f78">Showcase, wishlist, cart drawer, invoices &amp; admin dashboard</text>
+
+  <rect x="468" y="352" width="202" height="106" fill="#151519" stroke="#f3f1ea" stroke-opacity="0.12"/>
+  <text x="492" y="390" font-family="Onest,sans-serif" font-size="15" font-weight="600" fill="#f3f1ea">Stain Calculator</text>
+  <rect x="492" y="410" width="136" height="6" fill="#ff3b1d" fill-opacity="0.7"/>
+  <rect x="492" y="426" width="94" height="6" fill="#807f78" fill-opacity="0.35"/>
+
+  <rect x="690" y="352" width="202" height="106" fill="#151519" stroke="#f3f1ea" stroke-opacity="0.12"/>
+  <text x="714" y="390" font-family="Onest,sans-serif" font-size="15" font-weight="600" fill="#f3f1ea">Order Tracking</text>
+  <rect x="714" y="410" width="136" height="6" fill="#f3f1ea" fill-opacity="0.65"/>
+  <rect x="714" y="426" width="108" height="6" fill="#807f78" fill-opacity="0.35"/>
+
+  <rect x="468" y="476" width="424" height="114" fill="#17171b" stroke="#f3f1ea" stroke-opacity="0.12"/>
+  <text x="492" y="514" font-family="Onest,sans-serif" font-size="15" font-weight="600" fill="#f3f1ea">Admin &amp; Invoice Modules</text>
+  <text x="492" y="544" font-family="Onest,sans-serif" font-size="12" letter-spacing="2" fill="#807f78">REACT · VITE · JAVASCRIPT · NODE</text>
+</svg>
