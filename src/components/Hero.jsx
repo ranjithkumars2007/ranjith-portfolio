@@ -180,12 +180,12 @@ export default function Hero({ revealed = true, onResumeClick }) {
             {PROFILE.roles.map((role, i) => (
               <span key={role} className="split-line-mask">
                 <span
-                  className="split-line-inner"
+                  className="split-line-inner transition-colors duration-300 hover:text-[var(--accent)]"
                   style={{
                     transform: revealed ? 'translateY(0%)' : 'translateY(110%)',
                     opacity: revealed ? 1 : 0,
-                    transitionDelay: `${200 + i * 80}ms`,
-                    transitionDuration: '760ms',
+                    filter: revealed ? 'blur(0px)' : 'blur(10px)',
+                    transition: `transform 820ms var(--ease-expo) ${200 + i * 95}ms, opacity 700ms var(--ease-expo) ${200 + i * 95}ms, filter 760ms var(--ease-expo) ${200 + i * 95}ms, color 260ms ease`,
                   }}
                 >
                   {role}

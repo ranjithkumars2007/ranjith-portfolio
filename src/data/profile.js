@@ -13,7 +13,7 @@ export const PROFILE = {
   firstName: 'Ranjith',
   lastName: 'Kumar',
   shortName: 'RK',
-  roles: ['Student', 'Developer', 'Builder', 'Engineer'],
+  roles: ['Student', 'Developer', 'Engineer', 'Builder'],
   heroDescription:
     'Information Technology undergraduate with internship experience in web development and full-stack development — building practical solutions with React, Node.js, Java, Salesforce CRM, and UiPath RPA.',
   availabilityBadge: 'Seeking Entry-Level Software Opportunities',
