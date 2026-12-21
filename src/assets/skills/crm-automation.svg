@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 700" width="500" height="700">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="46%" r="60%">
+      <stop offset="0%" stop-color="#ff3b1d" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="500" height="700" rx="28" fill="#101014"/>
+  <rect width="500" height="700" rx="28" fill="url(#glow)"/>
+  <rect x="18" y="18" width="464" height="664" rx="20" fill="none" stroke="#f3f1ea" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <text x="44" y="64" font-family="Onest,sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#ff3b1d">04</text>
+  <text x="456" y="64" text-anchor="end" font-family="Onest,sans-serif" font-size="11" letter-spacing="2.4" fill="#807f78">DISCIPLINE</text>
+  <line x1="44" y1="84" x2="456" y2="84" stroke="#f3f1ea" stroke-opacity="0.12"/>
+
+  <text x="44" y="168" font-family="Anton,sans-serif" font-size="60" fill="#f3f1ea">CRM &amp;</text>
+  <text x="44" y="230" font-family="Anton,sans-serif" font-size="56" fill="#ff3b1d">AUTOMATION</text>
+
+  <rect x="44" y="310" width="412" height="128" rx="16" fill="#17171d" stroke="#ff3b1d" stroke-opacity="0.45"/>
+  <text x="72" y="362" font-family="Onest,sans-serif" font-size="26" font-weight="600" fill="#f3f1ea">Salesforce CRM</text>
+  <text x="72" y="400" font-family="Onest,sans-serif" font-size="12" letter-spacing="2" fill="#ff3b1d">PROJECT EXPERIENCE</text>
+
+  <rect x="44" y="464" width="412" height="128" rx="16" fill="#17171d" stroke="#f3f1ea" stroke-opacity="0.18"/>
+  <text x="72" y="516" font-family="Onest,sans-serif" font-size="26" font-weight="600" fill="#f3f1ea">UiPath Studio</text>
+  <text x="72" y="554" font-family="Onest,sans-serif" font-size="12" letter-spacing="2" fill="#ff3b1d">PROJECT EXPERIENCE</text>
+</svg>

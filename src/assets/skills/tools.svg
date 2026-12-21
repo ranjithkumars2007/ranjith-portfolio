@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 700" width="500" height="700">
+  <defs>
+    <radialGradient id="glow" cx="76%" cy="72%" r="62%">
+      <stop offset="0%" stop-color="#ff3b1d" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="500" height="700" rx="28" fill="#0f1014"/>
+  <rect width="500" height="700" rx="28" fill="url(#glow)"/>
+  <rect x="18" y="18" width="464" height="664" rx="20" fill="none" stroke="#f3f1ea" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <text x="44" y="64" font-family="Onest,sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#ff3b1d">05</text>
+  <text x="456" y="64" text-anchor="end" font-family="Onest,sans-serif" font-size="11" letter-spacing="2.4" fill="#807f78">DISCIPLINE</text>
+  <line x1="44" y1="84" x2="456" y2="84" stroke="#f3f1ea" stroke-opacity="0.12"/>
+
+  <text x="44" y="168" font-family="Anton,sans-serif" font-size="60" fill="#f3f1ea">TOOLS &amp;</text>
+  <text x="44" y="230" font-family="Anton,sans-serif" font-size="56" fill="#ff3b1d">PLATFORMS</text>
+
+  <g font-family="Onest,sans-serif">
+    <line x1="44" y1="306" x2="456" y2="306" stroke="#f3f1ea" stroke-opacity="0.1"/>
+    <text x="44" y="354" font-size="25" font-weight="600" fill="#f3f1ea">Git &amp; GitHub</text>
+    <text x="456" y="352" text-anchor="end" font-size="11" letter-spacing="1.4" fill="#ff3b1d">PROJECT</text>
+
+    <line x1="44" y1="386" x2="456" y2="386" stroke="#f3f1ea" stroke-opacity="0.1"/>
+    <text x="44" y="434" font-size="25" font-weight="600" fill="#f3f1ea">Android Studio</text>
+    <text x="456" y="432" text-anchor="end" font-size="11" letter-spacing="1.4" fill="#807f78">FAMILIAR</text>
+
+    <line x1="44" y1="466" x2="456" y2="466" stroke="#f3f1ea" stroke-opacity="0.1"/>
+    <text x="44" y="514" font-size="25" font-weight="600" fill="#f3f1ea">AutoCAD</text>
+    <text x="456" y="512" text-anchor="end" font-size="11" letter-spacing="1.4" fill="#807f78">FAMILIAR</text>
+
+    <line x1="44" y1="546" x2="456" y2="546" stroke="#f3f1ea" stroke-opacity="0.1"/>
+    <text x="44" y="594" font-size="25" font-weight="600" fill="#f3f1ea">Canva</text>
+    <text x="456" y="592" text-anchor="end" font-size="11" letter-spacing="1.4" fill="#807f78">FAMILIAR</text>
+  </g>
+</svg>

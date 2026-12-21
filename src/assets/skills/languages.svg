@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 700" width="500" height="700">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#ff3b1d" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="500" height="700" rx="28" fill="#101014"/>
+  <rect width="500" height="700" rx="28" fill="url(#glow)"/>
+  <rect x="18" y="18" width="464" height="664" rx="20" fill="none" stroke="#f3f1ea" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <text x="44" y="64" font-family="Onest,sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#ff3b1d">01</text>
+  <text x="456" y="64" text-anchor="end" font-family="Onest,sans-serif" font-size="11" letter-spacing="2.4" fill="#807f78">DISCIPLINE</text>
+  <line x1="44" y1="84" x2="456" y2="84" stroke="#f3f1ea" stroke-opacity="0.12"/>
+
+  <text x="44" y="168" font-family="Anton,sans-serif" font-size="56" fill="#f3f1ea">PROGRAMMING</text>
+  <text x="44" y="228" font-family="Anton,sans-serif" font-size="56" fill="#ff3b1d">LANGUAGES</text>
+
+  <g font-family="Onest,sans-serif">
+    <line x1="44" y1="296" x2="456" y2="296" stroke="#f3f1ea" stroke-opacity="0.1"/>
+    <text x="44" y="338" font-size="26" font-weight="600" fill="#f3f1ea">Java</text>
+    <text x="456" y="336" text-anchor="end" font-size="12" letter-spacing="1.6" fill="#ff3b1d">PROJECT</text>
+
+    <line x1="44" y1="364" x2="456" y2="364" stroke="#f3f1ea" stroke-opacity="0.1"/>
+    <text x="44" y="406" font-size="26" font-weight="600" fill="#f3f1ea">C</text>
+    <text x="456" y="404" text-anchor="end" font-size="12" letter-spacing="1.6" fill="#f3f1ea">CERTIFIED</text>
+
+    <line x1="44" y1="432" x2="456" y2="432" stroke="#f3f1ea" stroke-opacity="0.1"/>
+    <text x="44" y="474" font-size="26" font-weight="600" fill="#f3f1ea">Python</text>
+    <text x="456" y="472" text-anchor="end" font-size="12" letter-spacing="1.6" fill="#807f78">FAMILIAR</text>
+
+    <line x1="44" y1="500" x2="456" y2="500" stroke="#f3f1ea" stroke-opacity="0.1"/>
+    <text x="44" y="542" font-size="26" font-weight="600" fill="#f3f1ea">C#</text>
+    <text x="456" y="540" text-anchor="end" font-size="12" letter-spacing="1.6" fill="#807f78">FAMILIAR</text>
+
+    <line x1="44" y1="568" x2="456" y2="568" stroke="#f3f1ea" stroke-opacity="0.1"/>
+    <text x="44" y="610" font-size="26" font-weight="600" fill="#f3f1ea">SQL</text>
+    <text x="456" y="608" text-anchor="end" font-size="12" letter-spacing="1.6" fill="#ff3b1d">PROJECT</text>
+  </g>
+</svg>

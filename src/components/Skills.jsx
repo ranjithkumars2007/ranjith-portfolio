@@ -1,5 +1,23 @@
+import { useMemo } from 'react';
 import { SKILL_CATEGORIES } from '../data/skills';
-import { Eyebrow, InViewBlock, SplitLines } from './Reveal';
+import { Eyebrow, SplitLines } from './Reveal';
+import { CardHandGallery } from './ui/card-hand-gallery';
+
+import languagesCard from '../assets/skills/languages.svg';
+import frontendCard from '../assets/skills/frontend.svg';
+import backendCard from '../assets/skills/backend-db.svg';
+import crmCard from '../assets/skills/crm-automation.svg';
+import toolsCard from '../assets/skills/tools.svg';
+import coreCard from '../assets/skills/core-knowledge.svg';
+
+const CARD_IMAGES = {
+  languages: languagesCard,
+  frontend: frontendCard,
+  'backend-db': backendCard,
+  'crm-automation': crmCard,
+  tools: toolsCard,
+  'core-knowledge': coreCard,
+};
 
 const TIER_CLASS = {
   'Project Experience': 'border-[var(--accent)] text-[var(--accent)]',
@@ -11,10 +29,22 @@ const TIER_CLASS = {
 };
 
 export default function Skills() {
+  const cards = useMemo(
+    () =>
+      SKILL_CATEGORIES.map((category) => ({
+        id: category.id,
+        src: CARD_IMAGES[category.id] || languagesCard,
+        title: category.title,
+        description: category.description,
+        skills: category.skills,
+      })),
+    []
+  );
+
   return (
     <section
       id="skills"
-      className="border-t border-[var(--line)] px-[var(--gutter)] py-[var(--section)]"
+      className="overflow-x-clip border-t border-[var(--line)] px-[var(--gutter)] py-[var(--section)]"
     >
       <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
         <div>
@@ -25,55 +55,43 @@ export default function Skills() {
           />
         </div>
         <p className="type-eyebrow font-medium uppercase tracking-[0.22em] text-[var(--muted)]">
-          06 / Disciplines
+          0{SKILL_CATEGORIES.length} / Disciplines
         </p>
       </div>
 
-      <div className="mt-16 grid grid-cols-1 gap-x-[var(--gutter)] border-t border-[var(--line)] md:grid-cols-2 lg:grid-cols-3">
-        {SKILL_CATEGORIES.map((category, idx) => (
-          <InViewBlock
-            key={category.id}
-            delay={idx * 75}
-            className="flex flex-col border-b border-[var(--line)] py-10"
-          >
-            <div className="flex items-baseline justify-between gap-4">
-              <span className="font-sans type-eyebrow font-semibold tabular-nums tracking-[0.2em] text-[var(--accent)]">
-                0{idx + 1}
-              </span>
-              <span className="type-eyebrow uppercase tracking-[0.18em] text-[var(--muted)]">
-                {category.skills.length} {category.skills.length === 1 ? 'skill' : 'skills'}
-              </span>
-            </div>
+      {/* Interactive Card-Hand Fan Gallery */}
+      <div className="mt-14 lg:mt-16">
+        <CardHandGallery
+          cards={cards}
+          cardWidth={236}
+          renderRightPanel={(activeCard) => (
+            <div className="text-left">
+              <p className="type-body text-[var(--muted)]">
+                {activeCard.description}
+              </p>
 
-            <h3 className="mt-4 font-sans type-h3 font-semibold tracking-[-0.01em] text-[var(--foreground)]">
-              {category.title}
-            </h3>
-
-            <p className="mt-2 type-body text-[var(--muted)]">
-              {category.description}
-            </p>
-
-            <ul className="mt-6 space-y-3">
-              {category.skills.map((skill) => (
-                <li
-                  key={skill.name}
-                  className="flex items-center justify-between gap-3 border-t border-[var(--line)] pt-3"
-                >
-                  <span className="type-body font-medium text-[var(--foreground)]">
-                    {skill.name}
-                  </span>
-                  <span
-                    className={`rounded-full border px-3 py-1 text-[0.7rem] font-medium uppercase tracking-[0.14em] whitespace-nowrap ${
-                      TIER_CLASS[skill.level] || TIER_CLASS.Learning
-                    }`}
+              <ul className="mt-5 space-y-2.5 border-t border-[var(--line)] pt-4">
+                {activeCard.skills.map((skill) => (
+                  <li
+                    key={skill.name}
+                    className="flex items-center justify-between gap-3 border-b border-[var(--line)] pb-2.5 last:border-b-0 last:pb-0"
                   >
-                    {skill.level}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </InViewBlock>
-        ))}
+                    <span className="text-[0.95rem] font-medium text-[var(--foreground)]">
+                      {skill.name}
+                    </span>
+                    <span
+                      className={`shrink-0 whitespace-nowrap rounded-full border px-2.5 py-0.5 text-[0.65rem] font-medium uppercase tracking-[0.12em] ${
+                        TIER_CLASS[skill.level] || TIER_CLASS.Learning
+                      }`}
+                    >
+                      {skill.level}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        />
       </div>
     </section>
   );
